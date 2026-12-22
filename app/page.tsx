@@ -38,6 +38,17 @@ const routes = [
   ["Pune to Hyderabad", "560 km", "Hyderabad"],
 ];
 
+const cityPhotos = [
+  { city: "Mumbai", photos: ["Mumbai 1", "Mumbai 2", "Mumbai 3", "Mumbai 4", "Mumbai 5"].map((alt, index) => ({
+    src: `/cities/mumbai${index + 1}.jpg`,
+    alt,
+  })) },
+  { city: "Goa", photos: ["Goa 1", "Goa 2", "Goa 3", "Goa 4"].map((alt, index) => ({
+    src: `/cities/Goa${index + 1}.jpg`,
+    alt,
+  })) },
+];
+
 const fleet = [
   ["Hatchback", "[ADD SEATS]", "[ADD LUGGAGE]", "AC"],
   ["Sedan (Dzire)", "[ADD SEATS]", "[ADD LUGGAGE]", "AC"],
@@ -112,10 +123,24 @@ export default function Home() {
             <div className="section-heading reveal"><span className="eyebrow">Popular destinations</span><h2>Routes from Pune</h2><p>Explore popular intercity routes. Starting fares need to be confirmed by CityCab.</p></div>
             <div className="card-grid">
               {routes.map(([route,distance,destination]) => <article className="card route-card reveal" key={route}>
-                <img src={`https://images.unsplash.com/photo-${destination === "Mumbai" ? "1595658658481-d53d3e001624" : "1500530855697-b586d89ba3ee"}?auto=format&fit=crop&w=900&q=75`} alt={`Scenic journey to ${destination}`} loading="lazy"/>
+                <img src={destination === "Mumbai" ? "/cities/mumbai1.jpg" : destination === "Goa" ? "/cities/Goa1.jpg" : `https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=75`} alt={`Scenic journey to ${destination}`} loading="lazy"/>
                 <div className="route-content"><div className="route-meta"><span>{distance}</span><strong>Starting fare: [ADD FARE]</strong></div><h3>{route}</h3><a className="btn btn-outline route-book" href="#booking" data-route={route}>Book {icon("route")}</a></div>
               </article>)}
             </div>
+          </div>
+        </section>
+
+        <section className="section" id="city-photos">
+          <div className="container">
+            <div className="section-heading reveal"><span className="eyebrow">Destination gallery</span><h2>Explore Mumbai and Goa</h2><p>Photos from the destinations available for travel planning.</p></div>
+            {cityPhotos.map(({ city, photos }) => (
+              <div className="city-gallery reveal" key={city}>
+                <h3>{city}</h3>
+                <div className="city-photo-grid">
+                  {photos.map((photo) => <img src={photo.src} alt={photo.alt} loading="lazy" key={photo.src}/>)}
+                </div>
+              </div>
+            ))}
           </div>
         </section>
 

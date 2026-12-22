@@ -92,6 +92,12 @@ h3 { color: var(--navy); }
 .route-card h3 { margin:10px 0 5px; font-size:1.05rem; }
 .route-card .btn { width:100%; margin-top:14px; min-height:42px; }
 
+.city-gallery + .city-gallery { margin-top:32px; }
+.city-gallery h3 { margin:0 0 14px; font-size:1.35rem; color:var(--navy); }
+.city-photo-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:14px; }
+.city-gallery:last-child .city-photo-grid { grid-template-columns:repeat(4,1fr); }
+.city-photo-grid img { width:100%; height:190px; object-fit:cover; border-radius:14px; box-shadow:0 8px 24px rgba(11,29,58,.10); }
+
 .fleet-card { padding:0; }
 .fleet-image { height:190px; display:grid; place-items:center; background:linear-gradient(145deg,#eef2f7,#fff); }
 .fleet-image img { max-height:170px; object-fit:contain; }
@@ -151,6 +157,7 @@ h3 { color: var(--navy); }
   .trust-grid { grid-template-columns:repeat(2,1fr); }
   .trust-item:nth-child(2) { border-right:0; }
   .card-grid { grid-template-columns:repeat(2,1fr); }
+  .city-photo-grid, .city-gallery:last-child .city-photo-grid { grid-template-columns:repeat(2,1fr); }
   .benefits-grid { grid-template-columns:repeat(2,1fr); }
   .footer-grid { grid-template-columns:1.5fr repeat(2,1fr); }
 }
@@ -169,7 +176,7 @@ h3 { color: var(--navy); }
   .trust-item { min-height:82px; padding:12px 8px; border-bottom:1px solid var(--border); }
   .trust-item:nth-child(2) { border-right:0; }
   .trust-item .trust-icon { width:38px; height:38px; }
-  .card-grid, .benefits-grid, .steps { grid-template-columns:1fr; }
+  .card-grid, .benefits-grid, .steps, .city-photo-grid, .city-gallery:last-child .city-photo-grid { grid-template-columns:1fr; }
   .cta-inner { align-items:flex-start; flex-direction:column; }
   .cta-actions { width:100%; flex-direction:column; }
   .footer-grid { grid-template-columns:1fr 1fr; }
