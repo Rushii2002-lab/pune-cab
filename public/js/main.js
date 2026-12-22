@@ -1,6 +1,6 @@
 (() => {
-  const phone = "[ADD PHONE]";
-  const whatsappNumber = "[ADD WHATSAPP]";
+  const phone = "+91 88059 63225";
+  const whatsappNumber = "+91 88059 63225";
   const normalizedPhone = phone.replace(/\D/g, "");
   const normalizedWhatsApp = whatsappNumber.replace(/\D/g, "");
 

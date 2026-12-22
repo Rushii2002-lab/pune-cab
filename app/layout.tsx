@@ -20,11 +20,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   const localBusiness = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: "CityCab",
+    name: "Intercity Rides",
     description: "Outstation and intercity cab service in Pune.",
-    telephone: "[ADD PHONE]",
-    email: "[ADD EMAIL]",
-    address: { "@type": "PostalAddress", addressLocality: "Pune", addressRegion: "Maharashtra", addressCountry: "IN", streetAddress: "[ADD ADDRESS]" },
+    telephone: "+91 88059 63225",
+    email: "support@cabforintercityride.com",
+    address: { "@type": "PostalAddress", addressLocality: "Pune", addressRegion: "Maharashtra", addressCountry: "IN", postalCode: "411047", streetAddress: "Dadaji Vasti, Lohgaon" },
   };
 
   return (

@@ -160,7 +160,7 @@ export default function Home() {
         </section>
 
         <section className="cta section" id="contact">
-          <div className="container cta-inner reveal"><div><h2>Ready to travel?</h2><p>Call or WhatsApp CityCab to plan your next ride.</p></div><div className="cta-actions"><a className="btn btn-primary contact-call" href="#">Call [ADD PHONE]</a><a className="btn btn-outline contact-whatsapp" href="#" style={{background:"white"}}>WhatsApp [ADD PHONE]</a></div></div>
+          <div className="container cta-inner reveal"><div><h2>Ready to travel?</h2><p>Call or WhatsApp Intercity Rides to plan your next ride.</p></div><div className="cta-actions"><a className="btn btn-primary contact-call" href="tel:+918805963225">Call +91 88059 63225</a><a className="btn btn-outline contact-whatsapp" href="https://wa.me/918805963225" style={{background:"white"}}>WhatsApp +91 88059 63225</a></div></div>
         </section>
       </main>
 
@@ -169,8 +169,8 @@ export default function Home() {
           <div className="footer-grid">
             <div><a className="brand" href="#home"><span className="brand-mark">{icon("car")}</span>CityCab</a><p>Pune outstation and intercity cab service.</p></div>
             <div><h3>Quick links</h3><div className="footer-links"><a href="#services">Services</a><a href="#routes">Routes</a><a href="#fleet">Fleet</a><a href="#faq">FAQ</a></div></div>
-            <div><h3>Contact</h3><p>[ADD PHONE]<br/>[ADD WHATSAPP]<br/>[ADD EMAIL]<br/>[ADD ADDRESS]</p></div>
-            <div><h3>Service areas & social</h3><p>Pune, Maharashtra and intercity destinations. [ADD SERVICE AREAS]</p><div className="footer-links"><a href="#">[ADD FACEBOOK]</a><a href="#">[ADD INSTAGRAM]</a></div></div>
+            <div><h3>Contact</h3><p>+91 88059 63225<br/>+91 88059 63225<br/>support@cabforintercityride.com<br/>Dadaji Vasti, Lohgaon, Pune, Maharashtra 411047</p></div>
+            <div><h3>Service areas</h3><p>Pune, Maharashtra and intercity destinations.</p></div>
           </div>
           <div className="copyright">© {new Date().getFullYear()} CityCab. All rights reserved.</div>
         </div>
